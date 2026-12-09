@@ -1,43 +1,70 @@
 # Kopi Ruang Kita
 
-Website profil coffee shop **Kopi Ruang Kita** — proyek UTS Pemrograman Web (ILK2106), Fakultas Ilmu Komputer dan Teknologi Informasi, Universitas Sumatera Utara.
+Website profil coffee shop Kopi Ruang Kita, dikembangkan sebagai proyek akhir mata kuliah Pemrograman Web dan Basis Data di Universitas Sumatera Utara.
 
-> Live: https://kopi-ruang-kita.vercel.app
+**Live Website:** https://kopiruangkita.web.id
 
-## Tentang
-Landing page satu halaman (7 section utama) untuk coffee shop fiktif di Kota Medan: memperkenalkan tempat, menu, promo, dan informasi lokasi. Data bersifat dummy/statis — tanpa backend dan tanpa database.
+## About
 
-## Teknologi
-- [React 19](https://react.dev) + [Vite 8](https://vite.dev)
-- [Tailwind CSS 4](https://tailwindcss.com)
-- JavaScript (ES modules)
+Kopi Ruang Kita merupakan website yang dirancang untuk memperkenalkan coffee shop, menampilkan menu dan promo, serta menyediakan informasi kontak bagi pengunjung.
 
-## Section
-Navbar · Hero · Tentang Kami · Menu Coffee Shop · Promo Hari Ini · Hubungi Kami · Footer
+## Features
 
-## Fitur
-- **Filter kategori menu** — tombol All / Coffee / Non-Coffee / Snack menampilkan-menyembunyikan menu (20 produk)
-- **Modal promo** — tombol "Lihat Promo" menampilkan detail promo beserta syarat & ketentuan
-- **Validasi form** — form "Hubungi Kami" memeriksa seluruh field terisi dan format email
-- **Animasi** — scroll-reveal pada section, hover pada card, indikator buka/tutup toko yang diperbarui tiap menit
-- **Responsif** — layout menyesuaikan desktop dan smartphone
+- Landing page responsif.
+- Informasi dan profil coffee shop.
+- Daftar menu dan kategori produk.
+- Informasi promo.
+- Formulir pesan dan kontak.
+- Panel admin dengan autentikasi untuk melihat pesan masuk dan ringkasan pesanan.
 
-## Menjalankan secara lokal
-```bash
-npm install
-npm run dev      # server pengembangan
-npm run build    # build produksi
-npm run preview  # pratinjau hasil build
-```
+## Tech Stack
 
-## Struktur
-```
-src/
-├── App.jsx          # komposisi halaman + animasi scroll-reveal
-├── App.css          # gaya kustom
-├── index.css        # Tailwind
-└── components/      # Navbar, Hero, About, Menu, Promo, Contact, Footer
-```
+- React 19
+- Vite 8
+- Tailwind CSS 4
+- JavaScript
+- Supabase (PostgreSQL, Authentication, Storage, REST API)
 
-## Tim
-Proyek dikerjakan secara tim. Kontribusi terlihat di [riwayat commit](https://github.com/axelmychro/kopi-ruang-kita/commits/main).
+## Architecture
+
+Proyek ini menggunakan React sebagai frontend dan Supabase sebagai Backend as a Service (BaaS).
+
+Supabase menangani kebutuhan database, autentikasi, penyimpanan gambar, dan API. Proyek tidak menggunakan server backend custom seperti Express.js.
+
+## Getting Started
+
+**Prerequisites:** Node.js 20+ dan npm.
+
+1. Clone repository:
+
+   ```bash
+   git clone https://github.com/axelmychro/kopi-ruang-kita.git
+   cd kopi-ruang-kita
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Buat file `.env` berdasarkan `.env_example`, kemudian isi konfigurasi Supabase:
+
+   ```env
+   VITE_SUPABASE_URL=your_supabase_url
+   VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+   ```
+
+4. Jalankan aplikasi:
+
+   ```bash
+   npm run dev
+   ```
+
+## Team
+
+Developed by the Kopi Ruang Kita team.
+
+---
+
+Kopi Ruang Kita
